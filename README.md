@@ -12,23 +12,14 @@ The goal of this portfolio is to specialize in bridging the gap between raw huma
 *   **HRIS & Automation:** PeopleSoft, ADP Workforce Now, Dayforce, BambooHR API, API Integrations, AI Enablement
 
 ---
-## 📊 Featured Project: Quantifying the ROI of Leadership Behavior
+## 👨‍💻 Data Analysis Projects:
 
-### The Business Problem
-Leadership behavioral issues and derailers under stress are often suspected to be driving high team turnover, but these assumptions are rarely quantified. Organizations frequently treat turnover as an inevitable market cost rather than a controllable operational leak tied to management capability.
-
-### The Objective
-This project demonstrates how to connect psychometric assessment data (simulating Hogan HDS derailers) to hard business outcomes (team turnover) using R. The goal is to move beyond "feel-good HR" and calculate a localized financial business case that proves the ROI of targeted executive coaching.
-
-### Methodology
-1. **Data Engineering & Integration:** Used `dplyr` to clean and merge synthetic HRIS headcount data (Span of Control, Tenure, Department) with psychometric assessment scores via a primary employee key.
-2. **Exploratory Data Analysis (EDA):** Generated correlation matrices and executive-ready scatter plots using `ggplot2` to visualize behavioral trends.
-3. **Statistical Modeling:** Executed linear regression models to isolate the specific variance caused by leadership derailers (e.g., Emotional Volatility / "Excitable").
-4. **Financial Translation:** Translated the statistical variance (R-squared) into a hard dollar amount, estimating the annual financial cost of specific leadership gaps. 
-
-### Key Findings & Business Impact
-*   **Data Translation:** Successfully isolated the "noise" (department, team size) to prove that specific personality derailers independently account for a statistically significant variance in team turnover.
-*   **Actionable Insight:** By identifying the exact dollar amount lost to poor emotional regulation under stress, this model provides executive leadership with the bulletproof financial justification needed to mandate targeted, high-ROI leadership development interventions.
+| Project | Tools Used | Key Insights |
+| :--- | :--- | :--- |
+| [Quantifying the ROI of Leadership Behavior](link_to_project_repo) | R Programming | Analyzed psychometric and HRIS data to isolate the financial impact of leadership derailers on team turnover using hierarchical regression. |
+| [Automated Time-Off Audit Workflow](link_to_project_repo) | Excel, BambooHR API | Engineered an automated API connection to extract and validate pending time-off requests, significantly reducing manual HR audit cycle times. |
+| [Global Sales Incentive Validation](link_to_project_repo) | Excel, Power BI | Validated compensation data for a $394M+ sales program to ensure defect-free payouts and built live, executive-facing dashboards. |
+| [Federal Compliance Risk Analysis](link_to_project_repo) | Qualtrics, Excel | Analyzed OFCCP enforcement data and designed survey instruments to identify workforce risk indicators and optimize regulatory strategy. |
 
 ---
 *Open to networking and discussing all things People Analytics, Organizational Capability, and HR Tech.*
