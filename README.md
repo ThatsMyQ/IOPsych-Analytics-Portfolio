@@ -8,18 +8,15 @@ The goal of this portfolio is to specialize in bridging the gap between raw huma
 
 ### 🛠️ Tech Stack & Core Competencies
 *   **Analytics & Visualization:** R/RStudio, Advanced Microsoft Excel (Power Query, Data Modeling), Tableau, Power BI, SPSS
-*   **Organizational Psychology:** Psychometrics (Hogan Assessments), Survey Design (Qualtrics), Mixed-Methods Job Analysis, Scenario Planning
+*   **Organizational Psychology:** Psychometrics, Survey Design (Qualtrics), Mixed-Methods Job Analysis, Scenario Planning
 *   **HRIS & Automation:** PeopleSoft, ADP Workforce Now, Dayforce, BambooHR API, API Integrations, AI Enablement
 
 ---
-## 👨‍💻 Data Analysis Projects:
+## 👨‍💻 Current Analysis Projects:
 
 | Project | Tools Used | Key Insights |
 | :--- | :--- | :--- |
 | [Quantifying the ROI of Leadership Behavior](link_to_project_repo) | R Programming | Analyzed psychometric and HRIS data to isolate the financial impact of leadership derailers on team turnover using hierarchical regression. |
-| [Automated Time-Off Audit Workflow](link_to_project_repo) | Excel, BambooHR API | Engineered an automated API connection to extract and validate pending time-off requests, significantly reducing manual HR audit cycle times. |
-| [Global Sales Incentive Validation](link_to_project_repo) | Excel, Power BI | Validated compensation data for a $394M+ sales program to ensure defect-free payouts and built live, executive-facing dashboards. |
-| [Federal Compliance Risk Analysis](link_to_project_repo) | Qualtrics, Excel | Analyzed OFCCP enforcement data and designed survey instruments to identify workforce risk indicators and optimize regulatory strategy. |
 
 ---
 *Open to networking and discussing all things People Analytics, Organizational Capability, and HR Tech.*
